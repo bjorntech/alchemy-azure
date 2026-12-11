@@ -75,7 +75,7 @@
     "effect": "^4.0.0"
   },
   "devDependencies": {
-    "@effect/platform-bun": "4.0.0",
+    "@effect/platform-bun": "4.2.1",
     "@effect/platform-node": "4.0.0",
     "@effect/platform-node-shared": "4.0.0",
     "@types/bun": "1.4.1",
